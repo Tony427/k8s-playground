@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: order-system
+data:
+  DATABASE_URL: "postgresql://orderuser:orderpass@postgres:5432/orderdb"

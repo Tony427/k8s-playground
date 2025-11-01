@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html class="dark" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>訂單詳情</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="sticky top-0 z-10 flex items-center bg-background-light dark:bg-background-dark/80 dark:backdrop-blur-sm px-4 py-3 justify-between border-b border-white/5">
+<div class="flex size-10 shrink-0 items-center justify-start text-black dark:text-white">
+<a href="index.html" class="flex items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</a>
+</div>
+<h1 class="text-black dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">訂單詳情</h1>
+<div class="flex w-10 items-center justify-end">
+<button id="deleteOrderBtn" class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 bg-transparent text-red-500 gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<main class="flex-1 p-4 space-y-6">
+<div class="bg-white dark:bg-[#1C2A3A] rounded-xl p-5 shadow-sm">
+<div class="flex justify-between items-start">
+<div>
+<h2 class="text-black dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">訂單 #123-4567890</h2>
+<p class="text-gray-500 dark:text-[#92adc9] text-sm font-normal leading-normal pt-1">下單日期 2024年8月12日</p>
+</div>
+<span class="text-green-500 text-sm font-semibold bg-green-500/10 px-3 py-1 rounded-full whitespace-nowrap">已出貨</span>
+</div>
+<div class="mt-6">
+<div class="flex items-center">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<p class="text-xs text-primary mt-2">處理中</p>
+</div>
+<div class="flex-1 h-0.5 bg-primary mb-5"></div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary">local_shipping</span>
+<p class="text-xs text-primary mt-2">已出貨</p>
+</div>
+<div class="flex-1 h-0.5 bg-gray-200 dark:bg-gray-700 mb-5"></div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">home</span>
+<p class="text-xs text-gray-400 dark:text-gray-500 mt-2">已送達</p>
+</div>
+</div>
+</div>
+<p class="text-gray-500 dark:text-[#92adc9] text-sm font-normal leading-normal text-center mt-4">預計送達: 2024年8月18日</p>
+</div>
+<div class="bg-white dark:bg-[#1C2A3A] rounded-xl shadow-sm overflow-hidden">
+<h3 class="text-black dark:text-white text-lg font-bold p-4 border-b border-gray-200 dark:border-white/10">商品 (2)</h3>
+<div class="divide-y divide-gray-200 dark:divide-white/10">
+<div class="flex gap-4 p-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20 shrink-0" data-alt="A classic crew neck t-shirt in navy blue" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDoMma-LHxb9hyXcpVZPP6J_7RlTnZgF6eoyx8Rnal-bTCIZXGoBfgpBxjd5bDPJm--V4kfLu2MnLVyNWCyAOb1vIPXPdZ1r6GllWqYAfe1Ftx0CkXqXND_nxAmcS37gRP9L_47YiElswhePgdQl5nIxYs9dSAJBRwatBFEWGaobMe2Q6voLQAXMsUaqtaDNP2HxkFwswDXh6qzooNhTEm0V1-TVjAp4VRmWkpl1pTIVHlw93CXRJ7vwRobgfZI6G1XDpUqxhY8DQ8");'></div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-black dark:text-white text-base font-medium leading-normal">經典圓領T恤</p>
+<p class="text-gray-500 dark:text-[#92adc9] text-sm font-normal leading-normal">數量: 1</p>
+<p class="text-gray-500 dark:text-[#92adc9] text-sm font-normal leading-normal">顏色: 海軍藍, 尺寸: L</p>
+</div>
+<div class="shrink-0"><p class="text-black dark:text-white text-base font-medium leading-normal">$25.00</p></div>
+</div>
+<div class="flex gap-4 p-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20 shrink-0" data-alt="A pair of modern wireless headphones in black" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCBbIHz1-Vj1rVnSYot1vcTY3Qppap_7AQwcZh1GMT9wsc5MRDsnro0ETG8sRyRxfBYEvJ8wSVQ-UFmgZv4F-JOM5Z9Hu_F-vsOJojx5nwHdg2OvHOZ3PJ9LItZZBcFDpi68jxOxrRgvc3ntlBhAziIzlh9xMFeQMeDOGcp3yRLi3quYinrZYUkvqp-7qGrm9XTQuCwy5VMRF_eCKq5jWXE8MfSsuMnG7W9cLdxxSlM945O8pKKWjSTY_4pzeYMlGBKS8ZxPxM-mbA");'></div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-black dark:text-white text-base font-medium leading-normal">無線耳機</p>
+<p class="text-gray-500 dark:text-[#92adc9] text-sm font-normal leading-normal">数量: 1</p>
+<p class="text-gray-500 dark:text-[#92adc9] text-sm font-normal leading-normal">顏色: 黑色</p>
+</div>
+<div class="shrink-0"><p class="text-black dark:text-white text-base font-medium leading-normal">$149.99</p></div>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-[#1C2A3A] rounded-xl p-5 shadow-sm">
+<h3 class="text-black dark:text-white text-lg font-bold mb-3">運送資訊</h3>
+<div class="flex items-start gap-4">
+<div class="mt-1 flex-shrink-0">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400">home</span>
+</div>
+<div>
+<p class="text-black dark:text-white text-base font-medium">Jane Doe</p>
+<p class="text-gray-500 dark:text-[#92adc9] text-sm">123 Market St, Suite 400<br/>San Francisco, CA 94103<br/>United States</p>
+</div>
+</div>
+<button class="mt-4 flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-primary/10 text-primary gap-2 text-base font-bold leading-normal tracking-[0.015em]">
+<span class="material-symbols-outlined text-primary text-xl">route</span>
+<span>追蹤包裹</span>
+</button>
+</div>
+<div class="bg-white dark:bg-[#1C2A3A] rounded-xl p-5 shadow-sm">
+<h3 class="text-black dark:text-white text-lg font-bold mb-4">付款摘要</h3>
+<div class="space-y-2 text-sm">
+<div class="flex justify-between">
+<p class="text-gray-500 dark:text-[#92adc9]">小計</p>
+<p class="text-black dark:text-white">$174.99</p>
+</div>
+<div class="flex justify-between">
+<p class="text-gray-500 dark:text-[#92adc9]">運費</p>
+<p class="text-black dark:text-white">$5.00</p>
+</div>
+<div class="flex justify-between">
+<p class="text-gray-500 dark:text-[#92adc9]">稅金</p>
+<p class="text-black dark:text-white">$15.75</p>
+</div>
+<div class="flex justify-between">
+<p class="text-gray-500 dark:text-[#92adc9]">折扣</p>
+<p class="text-green-500">-$10.00</p>
+</div>
+</div>
+<div class="border-t border-gray-200 dark:border-white/10 my-4"></div>
+<div class="flex justify-between">
+<p class="text-black dark:text-white text-lg font-bold">總計</p>
+<p class="text-black dark:text-white text-lg font-bold">$185.74</p>
+</div>
+</div>
+<div class="space-y-3 pb-4">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-primary text-white gap-2 text-base font-bold leading-normal tracking-[0.015em]">
+                    取得協助
+                </button>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-primary border border-primary/50 gap-2 text-base font-bold leading-normal tracking-[0.015em]">
+                    下載發票
+                </button>
+</div>
+</main>
+</div>
+
+<script>
+const API_BASE = '/api';
+let currentOrder = null;
+
+async function loadOrder() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const orderId = urlParams.get('id');
+
+    if (!orderId) {
+        alert('訂單ID不存在');
+        window.location.href = 'index.html';
+        return;
+    }
+
+    try {
+        const response = await fetch(`${API_BASE}/orders/${orderId}`);
+        if (!response.ok) {
+            throw new Error('訂單不存在');
+        }
+
+        currentOrder = await response.json();
+        displayOrder(currentOrder);
+    } catch (error) {
+        console.error('Error loading order:', error);
+        alert('無法載入訂單');
+        window.location.href = 'index.html';
+    }
+}
+
+function displayOrder(order) {
+    const statusLabels = {
+        pending: '待處理',
+        processing: '處理中',
+        shipped: '已出貨',
+        delivered: '已送達',
+        cancelled: '已取消'
+    };
+
+    const statusColors = {
+        pending: 'text-yellow-500 bg-yellow-500/10',
+        processing: 'text-blue-500 bg-blue-500/10',
+        shipped: 'text-green-500 bg-green-500/10',
+        delivered: 'text-purple-500 bg-purple-500/10',
+        cancelled: 'text-red-500 bg-red-500/10'
+    };
+
+    document.querySelector('main').innerHTML = `
+        <div class="bg-white dark:bg-[#1C2A3A] rounded-xl p-5 shadow-sm">
+            <div class="flex justify-between items-start">
+                <div>
+                    <h2 class="text-black dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">訂單 #${order.order_number}</h2>
+                    <p class="text-gray-500 dark:text-[#92adc9] text-sm font-normal leading-normal pt-1">下單日期 ${new Date(order.order_date).toLocaleDateString('zh-TW')}</p>
+                </div>
+                <span class="${statusColors[order.status]} text-sm font-semibold px-3 py-1 rounded-full whitespace-nowrap">${statusLabels[order.status]}</span>
+            </div>
+
+            ${order.status !== 'cancelled' && order.status !== 'delivered' ? `
+            <div class="mt-6">
+                <div class="flex items-center">
+                    <div class="flex flex-col items-center">
+                        <span class="material-symbols-outlined ${order.status === 'processing' || order.status === 'shipped' ? 'text-primary' : 'text-gray-400'}">check_circle</span>
+                        <p class="text-xs ${order.status === 'processing' || order.status === 'shipped' ? 'text-primary' : 'text-gray-400'} mt-2">處理中</p>
+                    </div>
+                    <div class="flex-1 h-0.5 ${order.status === 'shipped' ? 'bg-primary' : 'bg-gray-200 dark:bg-gray-700'} mb-5"></div>
+                    <div class="flex flex-col items-center">
+                        <span class="material-symbols-outlined ${order.status === 'shipped' ? 'text-primary' : 'text-gray-400 dark:text-gray-500'}">local_shipping</span>
+                        <p class="text-xs ${order.status === 'shipped' ? 'text-primary' : 'text-gray-400 dark:text-gray-500'} mt-2">已出貨</p>
+                    </div>
+                    <div class="flex-1 h-0.5 bg-gray-200 dark:bg-gray-700 mb-5"></div>
+                    <div class="flex flex-col items-center">
+                        <span class="material-symbols-outlined text-gray-400 dark:text-gray-500">home</span>
+                        <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">已送達</p>
+                    </div>
+                </div>
+            </div>
+            <p class="text-gray-500 dark:text-[#92adc9] text-sm font-normal leading-normal text-center mt-4">預計送達: ${new Date(order.estimated_delivery).toLocaleDateString('zh-TW')}</p>
+            ` : ''}
+        </div>
+
+        <div class="bg-white dark:bg-[#1C2A3A] rounded-xl shadow-sm overflow-hidden">
+            <h3 class="text-black dark:text-white text-lg font-bold p-4 border-b border-gray-200 dark:border-white/10">商品 (${order.items.length})</h3>
+            <div class="divide-y divide-gray-200 dark:divide-white/10">
+                ${order.items.map(item => `
+                    <div class="flex gap-4 p-4">
+                        ${item.image_url ? `
+                        <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20 shrink-0" style="background-image: url('${item.image_url}');"></div>
+                        ` : `
+                        <div class="bg-gray-200 dark:bg-gray-700 rounded-lg size-20 shrink-0 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-gray-400">image</span>
+                        </div>
+                        `}
+                        <div class="flex flex-1 flex-col justify-center">
+                            <p class="text-black dark:text-white text-base font-medium leading-normal">${item.product_name}</p>
+                            <p class="text-gray-500 dark:text-[#92adc9] text-sm font-normal leading-normal">數量: ${item.quantity}</p>
+                            ${item.color || item.size ? `
+                            <p class="text-gray-500 dark:text-[#92adc9] text-sm font-normal leading-normal">
+                                ${item.color ? `顏色: ${item.color}` : ''}${item.color && item.size ? ', ' : ''}${item.size ? `尺寸: ${item.size}` : ''}
+                            </p>
+                            ` : ''}
+                        </div>
+                        <div class="shrink-0"><p class="text-black dark:text-white text-base font-medium leading-normal">$${item.price.toFixed(2)}</p></div>
+                    </div>
+                `).join('')}
+            </div>
+        </div>
+
+        <div class="bg-white dark:bg-[#1C2A3A] rounded-xl p-5 shadow-sm">
+            <h3 class="text-black dark:text-white text-lg font-bold mb-3">運送資訊</h3>
+            <div class="flex items-start gap-4">
+                <div class="mt-1 flex-shrink-0">
+                    <span class="material-symbols-outlined text-gray-500 dark:text-gray-400">home</span>
+                </div>
+                <div>
+                    <p class="text-black dark:text-white text-base font-medium">${order.customer_name}</p>
+                    <p class="text-gray-500 dark:text-[#92adc9] text-sm">${order.customer_address.replace(/\n/g, '<br/>')}</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white dark:bg-[#1C2A3A] rounded-xl p-5 shadow-sm">
+            <h3 class="text-black dark:text-white text-lg font-bold mb-4">付款摘要</h3>
+            <div class="space-y-2 text-sm">
+                <div class="flex justify-between">
+                    <p class="text-gray-500 dark:text-[#92adc9]">小計</p>
+                    <p class="text-black dark:text-white">$${order.subtotal.toFixed(2)}</p>
+                </div>
+                <div class="flex justify-between">
+                    <p class="text-gray-500 dark:text-[#92adc9]">運費</p>
+                    <p class="text-black dark:text-white">$${order.shipping_fee.toFixed(2)}</p>
+                </div>
+                <div class="flex justify-between">
+                    <p class="text-gray-500 dark:text-[#92adc9]">稅金</p>
+                    <p class="text-black dark:text-white">$${order.tax.toFixed(2)}</p>
+                </div>
+                ${order.discount > 0 ? `
+                <div class="flex justify-between">
+                    <p class="text-gray-500 dark:text-[#92adc9]">折扣</p>
+                    <p class="text-green-500">-$${order.discount.toFixed(2)}</p>
+                </div>
+                ` : ''}
+            </div>
+            <div class="border-t border-gray-200 dark:border-white/10 my-4"></div>
+            <div class="flex justify-between">
+                <p class="text-black dark:text-white text-lg font-bold">總計</p>
+                <p class="text-black dark:text-white text-lg font-bold">$${order.total.toFixed(2)}</p>
+            </div>
+        </div>
+
+        ${order.status !== 'cancelled' ? `
+        <div class="bg-white dark:bg-[#1C2A3A] rounded-xl p-5 shadow-sm">
+            <h3 class="text-black dark:text-white text-lg font-bold mb-3">訂單狀態更新</h3>
+            <select id="statusSelect" class="w-full rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-[#101922] text-black dark:text-white p-3">
+                <option value="pending" ${order.status === 'pending' ? 'selected' : ''}>待處理</option>
+                <option value="processing" ${order.status === 'processing' ? 'selected' : ''}>處理中</option>
+                <option value="shipped" ${order.status === 'shipped' ? 'selected' : ''}>已出貨</option>
+                <option value="delivered" ${order.status === 'delivered' ? 'selected' : ''}>已送達</option>
+                <option value="cancelled" ${order.status === 'cancelled' ? 'selected' : ''}>已取消</option>
+            </select>
+            <button id="updateStatusBtn" class="mt-3 flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-primary text-white gap-2 text-base font-bold leading-normal tracking-[0.015em]">
+                更新狀態
+            </button>
+        </div>
+        ` : ''}
+    `;
+
+    // Add event listener for status update
+    const updateBtn = document.getElementById('updateStatusBtn');
+    if (updateBtn) {
+        updateBtn.addEventListener('click', updateOrderStatus);
+    }
+}
+
+async function updateOrderStatus() {
+    const newStatus = document.getElementById('statusSelect').value;
+
+    try {
+        const response = await fetch(`${API_BASE}/orders/${currentOrder.id}`, {
+            method: 'PATCH',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({ status: newStatus })
+        });
+
+        if (!response.ok) {
+            throw new Error('更新失敗');
+        }
+
+        alert('訂單狀態已更新');
+        loadOrder();
+    } catch (error) {
+        console.error('Error updating order:', error);
+        alert('更新訂單狀態失敗');
+    }
+}
+
+async function deleteOrder() {
+    if (!confirm('確定要刪除此訂單嗎？此操作無法復原。')) {
+        return;
+    }
+
+    try {
+        const response = await fetch(`${API_BASE}/orders/${currentOrder.id}`, {
+            method: 'DELETE'
+        });
+
+        if (!response.ok) {
+            throw new Error('刪除失敗');
+        }
+
+        alert('訂單已刪除');
+        window.location.href = 'index.html';
+    } catch (error) {
+        console.error('Error deleting order:', error);
+        alert('刪除訂單失敗');
+    }
+}
+
+document.getElementById('deleteOrderBtn').addEventListener('click', deleteOrder);
+
+loadOrder();
+</script>
+
+</body></html>
